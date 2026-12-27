@@ -2,6 +2,8 @@
 
 Run **Nebuchadnezzar** on Apple silicon with the built-in ARM64 game runtime and a native macOS launcher. Wrapper **1.0.0** supports the **GOG 1.4.9 Windows build (63132)** and the optional **The Adventures of Sargon** campaign.
 
+[Download the macOS wrapper v1.0.0](https://github.com/ProfDrLuigi/MacRecomp_Nebuchadnezzar/releases/download/v1.0.0/Nebuchadnezzar-1.0.0-macos-arm64.zip) · [Release notes and checksum](https://github.com/ProfDrLuigi/MacRecomp_Nebuchadnezzar/releases/tag/v1.0.0)
+
 ## Requirements
 
 - Apple silicon with macOS 26.6 or later and Metal 4 support.
