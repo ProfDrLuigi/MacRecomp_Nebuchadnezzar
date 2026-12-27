@@ -42,4 +42,4 @@ The standalone app keeps the game under `~/Library/Application Support/PCNative/
 
 ## Credits
 
-Nebuchadnezzar belongs to its original developers and publishers. This independent wrapper uses the [PCNative port](https://github.com/ProfDrLuigi/PCNative/tree/main/ports/nebuchadnezzar), wintomac and innoextract. See the [development notes](dev/README.md) and bundled license notices.
+Nebuchadnezzar belongs to its original developers and publishers. This independent wrapper uses wintomac and innoextract. See the [development notes](dev/README.md) and bundled license notices.
