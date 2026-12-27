@@ -1,0 +1,101 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "Nebuchadnezzar (macOS)",
+  "repo": "ProfDrLuigi/MacRecomp_Nebuchadnezzar",
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game",
+      "label": "Nebuchadnezzar GOG installation or offline setup",
+      "help": "Select the GOG 1.4.9 (63132) offline installer EXE with any BIN files beside it, or the Windows folder containing binary/win and data.",
+      "formats": [
+        {
+          "type": "folder"
+        },
+        {
+          "type": "file",
+          "extensions": [
+            "exe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "addon",
+      "role": "other",
+      "optional": true,
+      "label": "The Adventures of Sargon (optional)",
+      "help": "Select the additional GOG setup EXE or an extracted Sargon folder with the original DLC files and GOG metadata. Skip this if the game folder already contains Sargon.",
+      "formats": [
+        {
+          "type": "folder"
+        },
+        {
+          "type": "file",
+          "extensions": [
+            "exe"
+          ]
+        }
+      ]
+    }
+  ],
+  "start": {
+    "program": [
+      "Nebuchadnezzar.app"
+    ],
+    "args": [
+      "--play",
+      "--home={data}"
+    ]
+  },
+  "prepare": {
+    "program": [
+      "Nebuchadnezzar.app"
+    ],
+    "args": [
+      "--prepare",
+      "--home={data}",
+      "--game={input:game}",
+      "--addon={input:addon}"
+    ],
+    "done": [
+      "{data}/GameData/.nb-ready",
+      "{data}/GameData/binary/win/nebuchadnezzar.exe",
+      "{data}/GameData/data/mods/base/def/campaign.lua"
+    ],
+    "keeps_copy": true
+  },
+  "system": {
+    "macos": {
+      "version": "26.6",
+      "graphics": {
+        "metal": "4"
+      }
+    }
+  },
+  "saves": [
+    "{data}/Windows",
+    "{data}/Launcher.plist"
+  ],
+  "folders": {
+    "game": [
+      {
+        "path": "{data}/GameData"
+      }
+    ],
+    "saves": [
+      {
+        "path": "{data}/Windows"
+      }
+    ],
+    "logs": [
+      {
+        "path": "{data}/Logs"
+      }
+    ]
+  },
+  "exit_codes": {
+    "20": "Check the original GOG 1.4.9 game files, the optional Sargon expansion, and the space available for import."
+  }
+}

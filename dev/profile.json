@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "id": "nebuchadnezzar",
+  "title": "Nebuchadnezzar",
+  "game_version": "1.4.9 (GOG offline installer 63132)",
+  "app_version": "1.0.0",
+  "architecture": "arm64",
+  "deployment_target": "26.6",
+  "images": [
+    {
+      "name": "nebuchadnezzar.exe",
+      "sha256": "0e7fd0d2a5c8d5a1acd12cbda6431be9b8ba82c6f4d9cfe59240435a26af83a9",
+      "source": "game"
+    },
+    {
+      "name": "allegro-5.2.dll",
+      "sha256": "4e594872597638e6fee20994b48b7a43ee6079d668846bcc4c6f898a441f91b1",
+      "source": "game"
+    },
+    {
+      "name": "allegro_acodec-5.2.dll",
+      "sha256": "90b0f08c2f1195bf7b1b5e6edbc5b5a195dce7c6b7e5af263d34ffa909195a45",
+      "source": "game"
+    },
+    {
+      "name": "allegro_audio-5.2.dll",
+      "sha256": "f364aff17dc937fd64a9d11f5f8d289da31378b1cbb10adf7488c220e2285d71",
+      "source": "game"
+    },
+    {
+      "name": "allegro_font-5.2.dll",
+      "sha256": "695c38439535c3445b14d51952a44887bcff4b291231dff891d17721dee8ccc0",
+      "source": "game"
+    },
+    {
+      "name": "allegro_image-5.2.dll",
+      "sha256": "6edae25288be643df678af42913a8434a3e23b6f3c24f79066b7bf6740068a01",
+      "source": "game"
+    },
+    {
+      "name": "allegro_primitives-5.2.dll",
+      "sha256": "59dba9f4c0ce63c9557c1516fd0f8e48b783fb205784017dad819d41ca89a0e4",
+      "source": "game"
+    },
+    {
+      "name": "allegro_ttf-5.2.dll",
+      "sha256": "26a90b9cc24b9d9327b47e3f896296482d8de96a315bee4ba5d0c991e19021a2",
+      "source": "game"
+    },
+    {
+      "name": "lua.dll",
+      "sha256": "c1bf0c52855f311cf75a62f3add5a9d8f7214d6eadc6cd752523a9b2953b1555",
+      "source": "game"
+    },
+    {
+      "name": "libpng16.dll",
+      "sha256": "f5f96f9e04a2611ba3fc081dc39ca5b07d5042ee618c4d5191bb97f6f0dddb4b",
+      "source": "game"
+    },
+    {
+      "name": "zlib.dll",
+      "sha256": "e35ff0710a4d94ca2b01015fd1ada62d8d7734e131b59e29cc6aee2aa1691c26",
+      "source": "game"
+    },
+    {
+      "name": "msvcp140.dll",
+      "sha256": "7c26614e1d733892c2deac7e245ce115504b1d80592dd0a01b08e3e5a55f89ca",
+      "source": "system"
+    },
+    {
+      "name": "vcruntime140.dll",
+      "sha256": "d1f4225df2cd877dbf130d5668a021dce3f94118455ff5ec952061c30afc9ce7",
+      "source": "system"
+    },
+    {
+      "name": "vcruntime140_1.dll",
+      "sha256": "a7146c08f89fe5b04541ab507cdb59ff7b44534d4ba3c668a426c6450a03434e",
+      "source": "system"
+    },
+    {
+      "name": "Galaxy64.dll",
+      "sha256": "1a0235adf0e8e780583de4fc9b3e54375ca1fcdc5b90f4f4f6faec710eaa6294",
+      "source": "game"
+    }
+  ],
+  "environment": {
+    "WINTOMAC_NO_INTERP": "1",
+    "WINTOMAC_JIT": "0",
+    "MTL_HUD_ENABLED": "1"
+  },
+  "diagnostic": {
+    "app": "Nebuchadnezzar.app",
+    "identifier": "org.pcnative.nebuchadnezzar.diagnostic",
+    "executable": "Nebuchadnezzar"
+  },
+  "seeds": "seeds.txt",
+  "distribution": {
+    "provider": "GOG",
+    "game_id": "1272878400",
+    "build_id": "56333928581547975",
+    "steam_imports": 0,
+    "base_installer_sha256": "0845c25d9015f9cb250f8b6a121cb86ab3ecdc43caa61e454d332f3c26983352"
+  },
+  "renderer": {
+    "initial_backend": "Translated Allegro 5.2 OpenGL through PCNative",
+    "metal_api": "Native CAMetalLayer presentation; MetalFX spatial upscale; optional VideoToolbox low-latency frame interpolation",
+    "upscale_percent": [
+      100.0,
+      200.0
+    ],
+    "output_frame_limit": [
+      25.0,
+      144.0
+    ],
+    "frame_generation": "VTLowLatencyFrameInterpolationProcessor; runtime capability and initialization checks; original and generated presentation counters are separate"
+  },
+  "workflow": "ports/nebuchadnezzar/workflow.py",
+  "post_hooks": "video_settings_hooks.json"
+}
